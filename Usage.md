@@ -32,4 +32,12 @@ This is the body of the article, written in [Markdown](http://daringfireball.net
 
 ![Article with too long first paragraph](http://i.imgur.com/8OWJ4YB.png)
 
-Although there are some protections in place to cut the first paragraph off if it is super long, try to avoid long first paragraphs in general so everything stays nice and pretty.
+Although there are some protections in place to cut the first paragraph off if it is *super* long, try to avoid long first paragraphs in general so everything stays nice and pretty.
+
+##### Image
+The image may be the most complicated part of the article to get perfect. The ideal dimensions are a picture of at least **1000x450** pixels, as that is the size it will be cropped/expanded into on the front page news carousel. On the article page itself, the image will be **1000x300** pixels, and on the news page, the thumbnail will be **700x500** pixels (this is taller than the 450 pix I mentioned earlier, but the thumbnail isn't shown at full size, so it's all good). It may take some finagling to get it looking just right on all three pages, but do your best!
+
+**Note**: when you go back to edit the article, the image will not show as an attachment, but it is still attached! You don't need to re-attach it every time.
+
+##### Current
+By checking the "current" box, you mark the article as belonging in the news carousel on the home page. The carousel is ordered by the dates of the articles, and you can remove an article from the carousel at any time by editing it and unchecking "current".
