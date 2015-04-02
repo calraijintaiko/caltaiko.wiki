@@ -1,5 +1,4 @@
 ## Logging In
-
 To create or edit performances, members, articles, and videos, you'll first need to log in to the administrative account. Go to [www.caltaiko.org/login](http://www.caltaiko.org/login). You should see a page like this:
 
 ![Login Page](http://i.imgur.com/5IUi83t.png)
@@ -10,6 +9,27 @@ If you were successfully logged in, you should see something like this:
 
 ![Post Login](http://i.imgur.com/s5AmKDu.png)
 
-## News Articles
+## Articles
+News articles are short updates on the going-ons of the team. They are written in [Markdown](http://daringfireball.net/projects/markdown/syntax), and can have a single image associated with them. They also have Disqus comment threads, though so far nobody ever uses them :stuck_out_tongue: 
 
-News articles are short updates on the going-ons of the team. They are written in [Markdown](http://daringfireball.net/projects/markdown/syntax), and can have a single image associated with them.
+### Creating New Articles
+There are a few ways to create new news articles. Easiest most likely is simply going to the Admin dropdown in the nav-bar and selecting **Add Article**. The other ways are clicking the **Add Article** buttons on either the [home](http://www.caltaiko.org) or [news](http://www.caltaiko.org/news) pages.
+
+However you do it, you'll end up on the [news article creation page](http://www.caltaiko.org/news/new), which will look like this:
+
+![Article Creation Page](http://i.imgur.com/85KU40p.png)
+
+##### Title
+The title of the article should be self explanatory, though important to note is that it also serves as the URL for that article forevermore once you create it. In other words, if you create an article with the title "*Cal Taiko declared best club on campus*", the URL to reach that article will be `/news/cal-taiko-declared-best-club-on-campus`.
+
+Important to note, however, is that this URL is **permanent**, and does not change if you later go back and change the title! For instance, if you create an article with the title "Cal Tako so cool", and then later notice the typo and modify the title to become "Cal Taiko so cool", the URL will still be `/news/cal-tako-so-cool'. If this happens, just create a brand new article and delete the old one.
+
+##### Date
+The date you select is what is shown on the article as the date it was published. The reason for having this be customizable, rather than simply using the date the article is created, is that it allows you to go back and write articles for events that have already happened and then pretend the article was written around that same time.
+
+##### Text
+This is the body of the article, written in [Markdown](http://daringfireball.net/projects/markdown/syntax) syntax. They can be however long you want, but it is important to note that the very first paragraph is what will show up as the preview excerpt on the [news page](http://www.caltaiko.org/news). This means that if the first paragraph is too long, you can end up with awkward looking things like this:
+
+![Article with too long first paragraph](http://i.imgur.com/8OWJ4YB.png)
+
+Although there are some protections in place to cut the first paragraph off if it is super long, try to avoid long first paragraphs in general so everything stays nice and pretty.
