@@ -41,3 +41,14 @@ The image may be the most complicated part of the article to get perfect. The id
 
 ##### Current
 By checking the "current" box, you mark the article as belonging in the news carousel on the home page. The carousel is ordered by the dates of the articles, and you can remove an article from the carousel at any time by editing it and unchecking "current".
+
+### Editing Existing Articles
+To edit an existing article, first go to it's page. On the top right corner of the article you should see two symbols, a pencil and a trash can.
+
+![Editing existing article](http://i.imgur.com/TmJiZfA.png)
+
+Click the pencil to arrive at the article's edit page.
+
+![Article edit page](http://i.imgur.com/tenzu7X.png)
+
+This page has a form with all of the same entries as the article creation page. They all work the same way, so check out [[Creating New Articles|Usage#creating-new-articles]] for descriptions of each of them.
