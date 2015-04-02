@@ -1,9 +1,3 @@
-- [[Logging In|Usage#logging-in]]
-- [[Articles|Usage#articles]]
-    - [[Creating New Articles|Usage#creating-new-articles]]
-    - [[Editing Existing Articles|Usage#editing-existing-articles]]
-    - [[Deleting Articles|Usage#deleting-articles]]
-
 ## Logging In
 To create or edit performances, members, articles, and videos, you'll first need to log in to the administrative account. Go to [www.caltaiko.org/login](http://www.caltaiko.org/login). You should see a page like this:
 
