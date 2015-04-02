@@ -9,3 +9,7 @@ Enter the account credentials; if you don't know them, ask your predecessor.
 If you were successfully logged in, you should see something like this:
 
 ![Post Login](http://i.imgur.com/s5AmKDu.png)
+
+## News Articles
+
+News articles are short updates on the going-ons of the team. They are written in [Markdown](http://daringfireball.net/projects/markdown/syntax), and can have a single image associated with them.
