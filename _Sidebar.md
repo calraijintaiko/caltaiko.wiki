@@ -1,4 +1,4 @@
-## Usage Instructions
+### Usage Instructions
 - [[Logging In|Usage#logging-in]]
 - [[Articles|Usage#articles]]
     - [[Creating New Articles|Usage#creating-new-articles]]
