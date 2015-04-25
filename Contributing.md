@@ -67,6 +67,13 @@ First things first: you'll only be able to work on the website using a Mac or Li
     ```
     to install all of the project's gems
 
+1. Run the command
+
+    ```bash
+    overcommit --install
+    ```
+    to set up the Git hooks that enforce styling before allowing you to commit changes.
+
 1. Run the commands
     ```bash
     rake db:schema:load
