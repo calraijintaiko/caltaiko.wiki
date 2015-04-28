@@ -1,4 +1,4 @@
-If you're thinking of contributing to the development of the website, this is the page for you! These steps assume you're a member of the Cal Raijin Taiko GitHub organization, though there aren't too many differences if you're not. (A brief outline: fork the repo, set up the upstream remote, and then submit pull requests when you've got something.)
+If you're thinking of contributing to the development of the website, this is the page for you! These steps assume you're a member of the [Cal Raijin Taiko GitHub organization](https://github.com/calraijintaiko/caltaiko/wiki/Contributing#initial-setup), though there aren't too many differences if you're not. (A brief outline: fork the repo, set up the upstream remote, and then submit pull requests when you've got something.)
 
 ### Initial Setup
 First things first: you'll only be able to work on the website using a Mac or Linux machine. Sorry PC lovers! As far as I know, Windows doesn't support the most recent versions of Ruby, so you're out of luck. That being said, you could always run a Linux VirtualBox if you really wanted to ([instructions](http://www.psychocats.net/ubuntu/virtualbox)).
