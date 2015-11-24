@@ -3,6 +3,12 @@ If you're thinking of contributing to the development of the website, this is th
 ### Initial Setup
 First things first: you'll only be able to work on the website using a Mac or Linux machine. Sorry PC lovers! As far as I know, Windows doesn't support the most recent versions of Ruby, so you're out of luck. That being said, you could always run a Linux VirtualBox if you really wanted to ([instructions](http://www.psychocats.net/ubuntu/virtualbox)).
 
+Now, if you're on a Mac, things should be even easier for you. From the root repo level, you should be able to just run
+
+    bin/setup
+
+and have everything set itself up for you. If something goes wrong with that though, or you're on a Linux machine, here are the step-by-step directions:
+
 #### Installing Dependencies
 1. Install rvm by following [these](https://rvm.io/rvm/install) instructions
 1. Install the correct version of ruby:
