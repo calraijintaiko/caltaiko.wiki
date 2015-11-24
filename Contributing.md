@@ -93,4 +93,4 @@ rails s
 ```
 to begin running the web server; once you've done this, open up any browser, go to the url `localhost:3000` and see the app running on your local machine!
 
-When you ran the command `rake db:seed` you created a user for the site with username `caltaiko` and password `secret`, so if you want to see how the admin interface looks, go to `localhost:3000/login`, login with those credentials, and check it out.
+When you ran the command `rake db:seed` you created a user for the site with username `admin` and password `secret`, so if you want to see how the admin interface looks, go to `localhost:3000/login`, login with those credentials, and check it out.
